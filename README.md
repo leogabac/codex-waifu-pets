@@ -8,6 +8,7 @@ A collection of chibi pixel-art pets for ChatGPT Desktop and Codex. Each package
 | [Reiko](packages/reiko-terminal.tar.gz) | Reiko Hiramoto, in her default outfit. | [Preview](previews/reiko.png) |
 | [Holo](packages/holo-terminal.tar.gz) | Holo the Wise Wolf from *Spice and Wolf*. | [Preview](previews/holo.png) |
 | [Myuri](packages/myuri-terminal.tar.gz) | Holo’s daughter from *Wolf & Parchment*. | [Preview](previews/myuri.png) |
+| [Lain](packages/lain-terminal.tar.gz) | Lain Iwakura from *Serial Experiments Lain*, in her school uniform with a neutral idle pose. | [Preview](previews/lain.png) |
 
 ## Install
 
@@ -25,4 +26,4 @@ In an interactive Codex session, open `/pets` or select her directly with `/pets
 
 These sprites were made with generative AI. Official character reference sheets were provided where available, along with character sheets for the original characters. A GPT-Sol model used those sheets as visual references and directed ImageGen to create the pixel-art base sprites and individual animation frames. The generated frames were then assembled and checked with the pet tooling.
 
-Kuroha and Reiko are original characters created by [Fenrir Amadeus](https://x.com/fenriramadeus) a.k.a. this repository's owner. Holo and Myuri are unofficial fan sprites based on *Spice and Wolf* and *Wolf & Parchment*, respectively.
+Kuroha and Reiko are original characters created by [Fenrir Amadeus](https://x.com/fenriramadeus) a.k.a. this repository's owner. Holo, Myuri, and Lain are unofficial fan sprites based on *Spice and Wolf*, *Wolf & Parchment*, and *Serial Experiments Lain*, respectively.
